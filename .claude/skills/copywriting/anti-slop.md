@@ -6,7 +6,7 @@ Readers clock AI copy in one line. Run every draft through this list. Fix each h
 
 - Em-dashes. Zero. Rewrite with a period or comma.
 - "Every [X] needs [Y]" closers.
-- The flip: "This isn't X, it's Y." / "It's not about X. It's about Y."
+- The flip, in every form: "This isn't X, it's Y", "X, not Y", "X rather than Y", "X instead of Y", "It's not about X. It's about Y."
 - The reframe: "The question isn't X. The question is Y."
 - Pseudo-profound closers: "The math is the math." "The trajectory is clear." "And that changes everything."
 - Mirror sentences: "That's the pitch. That's the product."
@@ -21,6 +21,7 @@ Readers clock AI copy in one line. Run every draft through this list. Fix each h
 - Triads with matching grammar ("faster, smarter, better"). Two items or four, or break the rhythm.
 - Every paragraph the same length. Every sentence the same length.
 - Emoji as bullet points, unless the platform file says the audience expects it.
+- The same word or verb twice in one short post, or the brand name in back-to-back sentences.
 - Ending on a question nobody will answer ("What do you think?") unless replies are the goal and the question is specific.
 
 ## Replace with

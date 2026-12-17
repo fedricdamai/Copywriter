@@ -15,6 +15,7 @@ No single copy style is "the good one". The skill is knowing which style fits th
 - One idea per piece, stated with conviction.
 - Real numbers only. Verify stats with a current source before citing.
 - Run `anti-slop.md` on everything.
+- Writing for ADI, Chimera or GetOn: read `brands/house-rules.md` and the brand file first. They override everything above where they differ.
 
 ## Library map
 
@@ -22,7 +23,7 @@ No single copy style is "the good one". The skill is knowing which style fits th
 - `.claude/skills/copywriting/styles/`: triple-hook, micro-story, three-tests, pas, bab
 - `.claude/skills/copywriting/platforms/`: x, linkedin, instagram, tiktok, youtube, threads, email, landing-page
 - `.claude/skills/copywriting/anti-slop.md`: banned patterns and fixes
-- `.claude/skills/copywriting/brands/`: per-brand voice files and verified fact sheets
+- `.claude/skills/copywriting/brands/`: house-rules.md (all client brands), adi.md, chimera.md, geton.md, adi-facts.md
 - `drafts/`: dated copy drafts
 - `sources/`: transcripts and notes behind each style
 

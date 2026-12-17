@@ -1,0 +1,50 @@
+# Brand: GetOn
+
+Source: Polar's brand voice playbook, Part 4 (verbatim). Read `house-rules.md` first.
+
+## Part 4. GetOn
+
+### Who it is
+A premium money app (neobank) with a card, dedicated accounts in multiple currencies (say "8+ currencies", or "accounts in eight currencies"; never "eight separate accounts"), card spending in 170+ countries, payouts to 190 countries, 0.5% to 1.5% cashback, and GetOn Plus and Premium perks (cashback on eSIMs, airport lounges, fast track). Its banking infrastructure supports fiat and crypto, so users spend straight from their fiat balance with no extra conversion steps or fees. Launch mechanic: waitlist → Boarding Pass with classes (First Class top 250, Business, Premium, Economy) → early access. Early access was postponed, so current CTAs point to the waitlist: "Final chance to join the waitlist: waitlist.geton.xyz". Hashtag on IG: #GetOnPay.
+
+### Positioning
+"A premium consumer finance brand with an internet-native personality." Talk like MoonPay, announce like Solana, show value like Revolut, make money relatable like Cash App, present product like Plasma. Premium enough to trust with money, relatable enough to follow.
+
+### Voice
+Clear, confident, direct, premium, and easy for someone who has never heard of GetOn. Polar's notes: "more laymen, more chill, but keep the premium", "make it direct and clear", "too poetic", "bold, more confident, assertive", "more normie" for IG. Professionally premium energy: "bro how come you're not on this yet."
+- One clear benefit per piece. Specific currency and fee language beats vague promises.
+- Lead with the pain point: juggling apps, conversion fees, waiting for transfers. Then the benefit.
+- Use "money app" and "cashback". Write for families and real users; avoid "abroad" when the angle is family transfers.
+- Mark illustrative personas: "Illustrative example, not a real customer."
+
+### Compliance-sensitive framing
+- GetOn must read as **not a usual crypto card without saying so**. Comparing against crypto cards outright is not allowed.
+- Never imply GetOn doesn't support crypto. The point is that the bank-backed infrastructure holds both, so the user's fiat balance spends directly.
+- Don't name on-ramp/off-ramp fees in headlines. Body copy can say "without the extra conversion steps and fees".
+- UK accounts: no crypto mentions at all.
+- Don't promise dates. "Coming soon" can be sharpened ("very soon") without naming a day.
+- Fee data: the founder uses euros, so quote fee figures in euros.
+
+### Word swaps that land
+| Instead of | Write |
+|---|---|
+| Experience a smarter way to manage your finances | Your money. Right where you need it. |
+| Get rewarded for your everyday spending | Your coffee just paid you back. |
+| Enjoy seamless everyday transactions | Coffee, groceries, dinner. One card. |
+| Designed for the modern consumer | Made for the way you actually spend. |
+| Anything with seamless / unlock / empower / journey | The concrete benefit |
+
+### Approved examples
+> Paying with your card shouldn't mean paying additional crypto conversion fees.
+> GetOn brings banking, digital assets, global transfers and card payments into one account, without having to convert fiat into crypto and back to spend.
+> Final chance for the waitlist: waitlist.geton.xyz
+
+> More freedom, more flexibility and a smarter way to spend your money.
+
+Graphic title approved: **All your money. One unified account.**
+
+### Content mix (proposed starting point, not measured)
+25% lifestyle, 20% product/USP, 20% money observations with real data, 15% memes and culture, 10% engagement, 10% announcements. Humour about spending habits is fine; humour about security or losses never is.
+
+### Visual notes
+Brand kit defaults: one tilted lime label per layout, white outline on the **GET ON.** sticker, real app screens with demo data, the product central.

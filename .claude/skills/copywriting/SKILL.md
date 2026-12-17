@@ -61,6 +61,10 @@ New style: add `styles/<name>.md` using the same sections (when to use, structur
 
 ## Brands
 
-Before writing for a named brand, read `brands/<brand>.md` (voice, terminology, per-platform rules) and any `brands/<brand>-facts.md`. Brand rules override platform defaults. Only use facts from the fact sheet, or verify new ones and add them with a source.
+Before writing for a named brand, read `brands/house-rules.md`, then the brand file. Brand rules override the generic `platforms/` and `styles/` files wherever they differ (hashtags, line breaks, flips, tone).
 
-Current brands: ADI Chain (`brands/adi-chain.md`), ADI Foundation (`brands/adi-foundation.md`), shared facts in `brands/adi-facts.md`.
+- ADI Chain and ADI Foundation: `brands/adi.md`, facts in `brands/adi-facts.md`
+- Chimera Wallet: `brands/chimera.md`
+- GetOn: `brands/geton.md`
+
+Only use facts from a fact sheet, or verify new ones and add them with a source. Deliver final copy as ready-to-paste blockquotes, one per platform.
