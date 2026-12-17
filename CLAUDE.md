@@ -22,6 +22,8 @@ No single copy style is "the good one". The skill is knowing which style fits th
 - `.claude/skills/copywriting/styles/`: triple-hook, micro-story, three-tests, pas, bab
 - `.claude/skills/copywriting/platforms/`: x, linkedin, instagram, tiktok, youtube, threads, email, landing-page
 - `.claude/skills/copywriting/anti-slop.md`: banned patterns and fixes
+- `.claude/skills/copywriting/brands/`: per-brand voice files and verified fact sheets
+- `drafts/`: dated copy drafts
 - `sources/`: transcripts and notes behind each style
 
 ## When the user shares a new lesson (video, post, thread)

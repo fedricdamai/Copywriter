@@ -58,3 +58,9 @@ Styles stack. A typical post: Triple Hook opening, micro-story body, Three Tests
 ## Adding to this library
 
 New style: add `styles/<name>.md` using the same sections (when to use, structure, checks, example), add a row to the picker table, and save any source transcript in `/sources`. New platform: copy the section layout of an existing platform file.
+
+## Brands
+
+Before writing for a named brand, read `brands/<brand>.md` (voice, terminology, per-platform rules) and any `brands/<brand>-facts.md`. Brand rules override platform defaults. Only use facts from the fact sheet, or verify new ones and add them with a source.
+
+Current brands: ADI Chain (`brands/adi-chain.md`), ADI Foundation (`brands/adi-foundation.md`), shared facts in `brands/adi-facts.md`.

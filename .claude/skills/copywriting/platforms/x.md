@@ -6,7 +6,7 @@ Last checked: 2026-12-17
 Sharp, opinionated, fast. Smart person talking, not a brand announcing. Fragments welcome. Wit beats polish.
 
 ## Format
-- Single post: 280 characters for free accounts. Longer posts exist for paid accounts, but only the first lines show before "Show more". Write the first ~280 to stand alone.
+- Single post: 280 characters for free accounts. Long posts (Premium) collapse at 280 characters behind "Show more". Everything above that fold must work alone: hook, context, and the reason to expand. Count the characters (line breaks count, emoji count as 2).
 - Threads: post 1 is the whole game (use Triple Hook). Each post should make sense alone. 5 to 10 posts, not 25.
 - Line breaks: only where a real pause is. No one-word-per-line drama.
 - Links in the main post tend to cut reach (widely reported, not confirmed by X). Put them in a reply if reach matters.
