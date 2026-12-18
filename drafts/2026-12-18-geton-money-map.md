@@ -5,11 +5,20 @@ Polar: one-off post, not a series. Use version 8: plain and expanded, data about
 Rules: `brands/house-rules.md` + `brands/geton.md`. Attachment: GetOn-Money-Map-LinkedIn.pdf (6 pages).
 Existing drafts: the scheduled post ("Two clients. Three countries. Five financial apps.") and Basti's comment version. This is a third option.
 
-## Version 8 (plain, expanded; data is about accounts, not digital nomads)
+## Version 8 (plain, expanded; data is about accounts, not digital nomads; hook added)
 
-> The average American holds 3.6 financial accounts across different institutions, according to research from MX.
+Alt hooks:
+> Being paid in one currency and spending in another usually means managing several accounts at once.
+
+> How many apps does it take to get paid in dollars and spend in euros?
+
+Main:
+
+> If you earn in one currency and spend in another, your money is probably spread across more apps than it needs to be.
 >
-> For people who earn in one currency and spend in another, managing those accounts takes more work. Income from international clients arrives in one place, everyday spending runs through another, and moving money between them means switching apps and paying for currency conversion along the way. Knowing exactly what is available, and in which currency, becomes a regular task.
+> The average American already holds 3.6 financial accounts across different institutions, according to research from MX.
+>
+> For anyone paid by international clients, managing those accounts takes more work. Income arrives in one place, everyday spending runs through another, and moving money between them means switching apps and paying for currency conversion along the way. Knowing exactly what is available, and in which currency, becomes a regular task.
 >
 > GetOn is a money app built to bring that into one account. You can receive income, hold balances in the currencies you use, send money across borders and pay by card from the same app.
 >
