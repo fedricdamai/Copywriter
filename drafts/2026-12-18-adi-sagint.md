@@ -44,7 +44,7 @@ Brief from Polar: support the video, don't repeat it. The video covers the mecha
 >
 > That's the idea behind SAGINT's Digital Warehouse Receipts on ADI Chain. Each lot of critical minerals carries a record that lenders and insurers can check for themselves, so producers can use their stock to raise financing.
 >
-> Watch Svyatoslav Senyuta, CBO of ADI Foundation, explain what happens before a receipt is issued →
+> Watch the clip as Svyatoslav Senyuta explains how the process works.
 >
 > #ADIChain #ADIFoundation #OnchainEconomy
 
