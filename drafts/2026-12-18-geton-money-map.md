@@ -3,6 +3,24 @@
 Rules: `brands/house-rules.md` + `brands/geton.md`. Attachment: GetOn-Money-Map-LinkedIn.pdf (6 pages).
 Existing drafts: the scheduled post ("Two clients. Three countries. Five financial apps.") and Basti's comment version. This is a third option.
 
+## Version 5 (built from the carousel, closer on its big idea)
+
+Carousel: 1 The Digital Nomad (2 clients, 3 countries, 5 money apps) / 2 USD, paid by 2 clients in New York / 3 EUR, rent, groceries and coffee in Lisbon / 4 three countries this quarter: Portugal, the UK and Spain / 5 five money apps: two banks, a transfer app, a card app and a budget app / 6 One account for all of it. Join the waitlist.
+
+> Two banks, a transfer app, a card app and a budget app.
+>
+> For many professionals with international clients, that is the toolkit required just to get paid and cover the bills.
+>
+> Take a consultant based in Lisbon. Two clients in New York pay in USD, daily life runs in EUR, and this quarter's travel covers Portugal, the UK and Spain. Each currency brings its own conversion costs and another balance to reconcile.
+>
+> GetOn holds dedicated accounts in eight currencies within one app, with global transfers and a card that works in more than 170 countries.
+>
+> Our first Money Map follows one digital nomad's finances, from five apps to one account for all of it.
+>
+> Join the waitlist: waitlist.geton.xyz
+>
+> Illustrative example, not a real customer.
+
 ## Version 4 (less poetic, more professional)
 
 > For professionals earning from international clients, managing money often involves multiple currencies spread across several financial apps.
