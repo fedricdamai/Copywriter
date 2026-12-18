@@ -120,3 +120,22 @@ Carousel: 1 The Digital Nomad (2 clients, 3 countries, 5 money apps) / 2 USD, pa
 - [ ] "Five apps" matches the PDF.
 - [ ] Keep or cut the illustrative line (GetOn rule says mark personas).
 - [ ] No crypto mention, so the post is safe for UK accounts as written.
+
+## Version 9 (Polar's edit + new hook and pain description)
+
+> Earning in dollars and spending in euros shouldn't take five different apps.
+>
+> For anyone with international clients, the admin starts after the invoice is settled. Income lands in a dollar account, rent and daily costs come out of a euro account, and each transfer between them goes through a separate provider with its own exchange rate and fees.
+>
+> Over a month, that adds up to several balances to track and no single place that shows what you actually have.
+>
+> GetOn is a money app built to bring that into one account.
+>
+> You can receive income, hold balances in the currencies you use, send money across borders and pay by card from the same app. Every balance sits in one view, alongside your transfers and card payments, so checking what you have in each currency takes one app.
+>
+> Swipe through to see how it works in practice 👇
+
+Alt hooks:
+> For professionals with international clients, the hard part of getting paid starts after the money arrives.
+
+> Being paid in one currency and living in another usually means running your money across several apps.
