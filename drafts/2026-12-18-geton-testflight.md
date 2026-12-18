@@ -37,6 +37,17 @@ Levers: real scarcity (250 is a real limit), reason why (priority before the App
 **F. Plain announcement**
 > GetOn is live on TestFlight for the first 250, ahead of the App Store, so check your inbox for your code.
 
+## One-liners, more direct (v2)
+
+**G. Recommended**
+> The first 250 can download GetOn now, before the App Store. Your TestFlight access is in your inbox.
+
+**H. Shortest**
+> GetOn is on TestFlight for the first 250. Check your inbox.
+
+**I. Speaking to the 250**
+> First 250: your TestFlight access to GetOn is in your inbox. Download it now.
+
 ## Before posting
 
 - [ ] Are the 250 codes the First Class Boarding Pass holders? Version A says so. If not, use B or C.
