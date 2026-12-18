@@ -31,11 +31,19 @@ Alt hooks:
 >
 > The record shows where the material was mined and processed, plus every party that has held it since. SAGINT re-checks the lot at each handover, down to whether the weight matches the record.
 >
-> Those checks are the basis for a Digital Warehouse Receipt on ADI Chain.
+> Those checks are the basis for a Digital Warehouse Receipt on ADI Chain. SAGINT has issued these receipts since January 2026, starting with refined rare earth oxide.
 >
 > Watch Svyatoslav Senyuta break down how it works →
 >
 > #ADIChain #ADIFoundation #OnchainEconomy
+
+## Levers used (styles/sales-psychology.md)
+
+- Specificity: the weight check, January 2026, refined rare earth oxide.
+- Loss frame (LinkedIn hook): the lender's blind spot today, without naming fraud.
+- Peer proof: ReElement Technologies as the first producer.
+- Outcome frame: lenders and insurers check the evidence themselves.
+- Skipped on purpose: scarcity, urgency, anchoring (ADI rule).
 
 ## Before posting
 

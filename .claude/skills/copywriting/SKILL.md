@@ -41,8 +41,9 @@ Cold social audiences are mostly unaware or problem-aware. Email lists and retar
 | Three Tests (Harry Dry) | `styles/three-tests.md` | Headlines, ads, landing pages, taglines. Any line that must sell fast. Also the editing pass for every other style. | Never skip as an edit check |
 | PAS | `styles/pas.md` | Problem-aware readers. Cold email, ads, sales sections. | Reader doesn't feel the problem yet |
 | BAB | `styles/bab.md` | Transformation is easy to picture. Offers, case studies, testimonials. | Results you can't show or prove |
+| Sales psychology levers (April Wangtong) | `styles/sales-psychology.md` | Any piece with an ask: offers, pricing, sales emails, DMs, launch CTAs. Layer onto any structure above. | No-ask brand posts (use only specificity and peer proof). Never scarcity or anchoring for ADI. |
 
-Styles stack. A typical post: Triple Hook opening, micro-story body, Three Tests on every line. A typical landing page: Three Tests headline, PAS section, BAB case study.
+Styles stack. A typical post: Triple Hook opening, micro-story body, Three Tests on every line. A typical landing page: Three Tests headline, PAS section, BAB case study, sales psychology levers on pricing and CTA.
 
 ## Platforms
 
