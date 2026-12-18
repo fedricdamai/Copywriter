@@ -54,3 +54,4 @@ Brand kit defaults: one tilted lime label per layout, white outline on the **GET
 - Public posts don't mention TestFlight (Polar, 18 Dec). Keep the how-to in the email; the post just says access is in their inbox.
 - Access announcements (Polar, 18 Dec): premium = calm and short. Frame as early access, priority only. "Invite" over "code" or "access". Drop hype words like "even".
 - LinkedIn (Polar, 18 Dec): no imagery hooks ("an invoice that buys a coffee"). Open with the professional problem stated plainly, then a concrete scenario, then GetOn's numbers, then the series context and CTA.
+- Money Map (18 Dec) is a one-off, not a series. LinkedIn tone that landed: direct, assertive, full structured sentences, closing line = the carousel's big idea, then the waitlist CTA.

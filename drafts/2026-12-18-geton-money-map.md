@@ -1,7 +1,23 @@
-# GetOn LinkedIn: Money Map #1, the digital nomad (18 Dec 2026)
+# GetOn LinkedIn: Money Map, the digital nomad (18 Dec 2026)
+
+Polar: one-off post, not a series. Use version 6.
 
 Rules: `brands/house-rules.md` + `brands/geton.md`. Attachment: GetOn-Money-Map-LinkedIn.pdf (6 pages).
 Existing drafts: the scheduled post ("Two clients. Three countries. Five financial apps.") and Basti's comment version. This is a third option.
+
+## Version 6 (one-off, no series framing, direct and structured)
+
+> Many professionals with international clients run their finances across five apps: two banks, a transfer app, a card app and a budget app.
+>
+> Take a consultant based in Lisbon. Clients in New York pay in USD, daily expenses run in EUR, and work travel this quarter covers Portugal, the UK and Spain. Every currency adds conversion costs and another balance to reconcile.
+>
+> GetOn consolidates all of it, with dedicated accounts in eight currencies and a card accepted in more than 170 countries.
+>
+> Income and spending in every currency belong in one account.
+>
+> Join the waitlist: waitlist.geton.xyz
+>
+> Illustrative example, not a real customer.
 
 ## Version 5 (built from the carousel, closer on its big idea)
 
