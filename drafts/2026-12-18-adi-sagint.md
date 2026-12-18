@@ -34,7 +34,7 @@ Brief from Polar: support the video, don't repeat it. The video covers the mecha
 >
 > [tag SAGINT] addresses this by assigning each lot a Digital Warehouse Receipt, built from the producer's process data and re-checked at every transfer. Through ADI Foundation's partnership, these receipts are anchored on ADI Chain as a shared record that authorised lenders and insurers can consult independently.
 >
-> The implication extends beyond a single transaction. Verified material can serve as collateral, giving producers a clearer path to financing and institutions a consistent standard for assessing physical assets onchain. SAGINT has issued receipts for production material since January 2026, beginning with refined rare earth oxide from [tag ReElement Technologies].
+> Since January 2026, SAGINT has issued receipts for production material, beginning with refined rare earth oxide from [tag ReElement Technologies]. With each lot verified, that material can serve as collateral, giving producers a clearer path to financing and institutions a consistent standard for assessing physical assets onchain.
 >
 > Watch Svyatoslav Senyuta, Chief Business Officer at [tag ADI Foundation], explain the process behind each receipt.
 
