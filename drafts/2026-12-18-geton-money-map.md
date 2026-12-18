@@ -1,9 +1,25 @@
 # GetOn LinkedIn: Money Map, the digital nomad (18 Dec 2026)
 
-Polar: one-off post, not a series. Use version 7 (data, pain, solution, USP).
+Polar: one-off post, not a series. Use version 8: plain and expanded, data about accounts (not digital nomads).
 
 Rules: `brands/house-rules.md` + `brands/geton.md`. Attachment: GetOn-Money-Map-LinkedIn.pdf (6 pages).
 Existing drafts: the scheduled post ("Two clients. Three countries. Five financial apps.") and Basti's comment version. This is a third option.
+
+## Version 8 (plain, expanded; data is about accounts, not digital nomads)
+
+> The average American holds 3.6 financial accounts across different institutions, according to research from MX.
+>
+> For people who earn in one currency and spend in another, managing those accounts takes more work. Income from international clients arrives in one place, everyday spending runs through another, and moving money between them means switching apps and paying for currency conversion along the way. Knowing exactly what is available, and in which currency, becomes a regular task.
+>
+> GetOn is a money app built to bring that into one account. You can receive income, hold balances in the currencies you use, send money across borders and pay by card from the same app.
+>
+> In practice, income received in US dollars can stay in dollars until you need it, then be spent in euros without routing it through another provider. The GetOn card is accepted in more than 170 countries and earns between 0.5% and 1.5% cashback, and transfers can be sent to 190 countries.
+>
+> The carousel below shows what that looks like for one professional working across three countries.
+>
+> Join the waitlist: waitlist.geton.xyz
+
+Sources: MX consumer research, 3.6 accounts on average across multiple institutions (survey of 1,000+ US adults): https://mx.com/research/financial-apps-fall-short/ . Cashback, 170+ and 190 countries: GetOn brand facts in `brands/geton.md`.
 
 ## Version 7 (data → pain → solution → USP, no app list, no "eight currencies")
 
