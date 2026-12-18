@@ -1,0 +1,31 @@
+# GetOn LinkedIn: Money Map #1, the digital nomad (18 Dec 2026)
+
+Rules: `brands/house-rules.md` + `brands/geton.md`. Attachment: GetOn-Money-Map-LinkedIn.pdf (6 pages).
+Existing drafts: the scheduled post ("Two clients. Three countries. Five financial apps.") and Basti's comment version. This is a third option.
+
+## Version 3
+
+> An invoice paid in New York can pass through five apps before it buys a coffee in Lisbon.
+>
+> For remote professionals, that's an ordinary week. Income lands in USD, rent and groceries go out in EUR, and a work trip to London adds GBP to the mix. Each currency lives in a different place, with its own conversion fees and balance to track.
+>
+> GetOn holds dedicated accounts in eight currencies inside one app, so the dollars from New York and the euros for Lisbon sit side by side. One card covers spending in 170+ countries, and transfers reach 190.
+>
+> This is the first edition of our Money Map series, which looks at how different working lifestyles shape the way people manage their finances. First up: the digital nomad.
+>
+> Explore the full map below, and join the waitlist → waitlist.geton.xyz
+>
+> Illustrative example, not a real customer.
+
+## Why it differs
+
+- The hook is a picture (dollars in New York, a coffee in Lisbon) and an open loop, instead of the "Two clients. Three countries. Five apps." triad, which house rules flag as parallel-grammar.
+- The pain is shown as a week of real money movements, then GetOn answers it with numbers: eight currencies, 170+ countries, 190 for transfers.
+- The series intro comes after the value, so the first 210 characters sell the problem.
+- The persona is marked illustrative, per the GetOn rules.
+
+## Check
+
+- [ ] "Five apps" matches the PDF.
+- [ ] Keep or cut the illustrative line (GetOn rule says mark personas).
+- [ ] No crypto mention, so the post is safe for UK accounts as written.
