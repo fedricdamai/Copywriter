@@ -24,9 +24,12 @@ Main:
 >
 > Every balance sits in one view, alongside your transfers and card payments, so checking what you have in each currency takes one app.
 >
-> The carousel below shows what that looks like for one professional working across three countries.
->
-> Join the waitlist: waitlist.geton.xyz
+> Swipe through to see how it works in practice, then join the waitlist to bring your money into one place: waitlist.geton.xyz
+
+Alt CTAs:
+> Join the waitlist and manage every currency you earn and spend from one app: waitlist.geton.xyz
+
+> See one professional's money go from five apps to one account in the carousel, and join the waitlist to do the same: waitlist.geton.xyz
 
 Alt USP line (uses the approved "All your money. One unified account." language):
 > All your money sits in one unified account, so you always know what you have in every currency, wherever you spend it.
