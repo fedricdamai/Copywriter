@@ -1,9 +1,21 @@
 # GetOn LinkedIn: Money Map, the digital nomad (18 Dec 2026)
 
-Polar: one-off post, not a series. Use version 6.
+Polar: one-off post, not a series. Use version 7 (data, pain, solution, USP).
 
 Rules: `brands/house-rules.md` + `brands/geton.md`. Attachment: GetOn-Money-Map-LinkedIn.pdf (6 pages).
 Existing drafts: the scheduled post ("Two clients. Three countries. Five financial apps.") and Basti's comment version. This is a third option.
+
+## Version 7 (data → pain → solution → USP, no app list, no "eight currencies")
+
+> 18.5 million Americans now describe themselves as digital nomads, up from 7.3 million in 2019.
+>
+> Their banking hasn't caught up. Income arrives in one currency, rent and daily costs are paid in a second, and each transfer between them means extra apps and conversion costs.
+>
+> GetOn brings that financial life into one account. Get paid in dollars and spend in euros from the same app, with a card that works in more than 170 countries.
+>
+> Join the waitlist: waitlist.geton.xyz
+
+Source (keep out of the post): MBO Partners State of Independence 2025, via Fortune, 21 Sep 2026: https://fortune.com/2026/09/21/gen-z-millennials-american-dream-digital-nomads/ . MBO's own pages show 18.4M in one place and 18.5M in another; 18.5M is the figure most cited. MBO publishes a new count each November, so check for a 2026 update before posting.
 
 ## Version 6 (one-off, no series framing, direct and structured)
 

@@ -55,3 +55,4 @@ Brand kit defaults: one tilted lime label per layout, white outline on the **GET
 - Access announcements (Polar, 18 Dec): premium = calm and short. Frame as early access, priority only. "Invite" over "code" or "access". Drop hype words like "even".
 - LinkedIn (Polar, 18 Dec): no imagery hooks ("an invoice that buys a coffee"). Open with the professional problem stated plainly, then a concrete scenario, then GetOn's numbers, then the series context and CTA.
 - Money Map (18 Dec) is a one-off, not a series. LinkedIn tone that landed: direct, assertive, full structured sentences, closing line = the carousel's big idea, then the waitlist CTA.
+- LinkedIn structure Polar asked for (18 Dec): data → pain point → solution → USP → CTA. Don't itemise ("two banks, a transfer app..."). Convey multi-currency by showing it ("get paid in dollars and spend in euros from the same app") instead of quoting "eight currencies".
