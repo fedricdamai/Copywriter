@@ -26,6 +26,17 @@ Levers: real scarcity (250 is a real limit), reason why (priority before the App
 >
 > If you hold one of those codes, you can download the app through TestFlight before it reaches the App Store. Check your inbox for 3 simple steps.
 
+## Final, more assertive (v6)
+
+**Q. Recommended**
+> First Class, you're in. Download GetOn before the App Store even has it. Your access is waiting in your inbox.
+
+**R. Ownership**
+> First Class Boarding Pass holders: GetOn is yours before the App Store. Check your inbox and download it now.
+
+**S. Shortest**
+> First Class, you're in. Check your inbox and download GetOn now.
+
 ## Final (v5): the 250 are First Class Boarding Pass holders (confirmed by Polar)
 
 **O. Direct address (recommended)**
