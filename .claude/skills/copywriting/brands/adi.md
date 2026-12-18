@@ -59,3 +59,9 @@ Premium, institutional, digital, never futuristic or decorative. 70% deep navy m
 - Scan partner logos against the blacklist (Zoniqx, Trav AI, SQD Network) and the removed list (ZeroShadow, Naba Wallet, MENA Fintech Association).
 - Flag clearance-only names (Mastercard, Franklin Templeton, BNY, Visa) and FIFA / World Cup references for sign-off.
 - No partner twice in one graphic.
+
+## Learned from Polar's feedback (Dec 2026)
+- Video posts: the copy says why the topic matters; the video shows how. Don't repeat the walkthrough.
+- Video CTA format: "Watch [Full Name], [title] of ADI Foundation, explain [what]." Use "CBO" on X, the full title on LinkedIn. Never a bare "explains ↓".
+- LinkedIn stays on the topic's own institutional problem. Don't open on a macro stat from a neighbouring field (e.g. the global trade finance gap for a minerals post); it reads as unrelated.
+- LinkedIn order that works: trust problem → where the evidence breaks today → mechanism → ADI's place → implication → proof → named CTA.
