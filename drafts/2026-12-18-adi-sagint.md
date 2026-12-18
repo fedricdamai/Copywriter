@@ -6,11 +6,11 @@ Brief from Polar: support the video, don't repeat it. The video covers the mecha
 ## X (pick one)
 
 **A. Bankability (recommended)**
-> Critical minerals are hard to finance when lenders can't verify what's in the warehouse.
+> Critical minerals are hard to finance when lenders can't see inside the warehouse.
 >
-> SAGINT's Digital Warehouse Receipts on ADI Chain give financiers a record of each lot they can check, turning a producer's stock into bankable collateral.
+> SAGINT's Digital Warehouse Receipts put a verified record of each lot on ADI Chain, turning stock into bankable collateral.
 >
-> Svyatoslav Senyuta explains ↓
+> Watch Svyatoslav Senyuta, CBO of ADI Foundation, explain how it works.
 
 **B. Precedent**
 > In 2014, duplicate receipts at China's Qingdao port let one trader pledge the same metal to several banks.
@@ -28,16 +28,15 @@ Brief from Polar: support the video, don't repeat it. The video covers the mecha
 
 ## LinkedIn
 
-> The global trade finance gap stands at $2.5 trillion, according to the Asian Development Bank. In commodities, one question sits behind every lending decision: is the material behind this receipt really there, and is it what the paperwork says?
+> Critical minerals can only be financed at scale when the evidence behind each lot can be trusted.
 >
-> [tag SAGINT] answers it at the source. Each lot of critical minerals receives a Digital Warehouse Receipt built from the producer's own process data and re-verified at every handover. Through ADI Foundation's partnership, that record lives on ADI Chain, where authorised lenders and insurers can check it for themselves.
+> Much of that evidence still sits in paper records held by different parties across the supply chain, which makes origin and custody difficult to confirm before capital is committed.
 >
-> The impact reaches well beyond one warehouse. Producers from Africa to Asia can turn their stock into collateral, and financiers get evidence they can underwrite. Receipts have been live for production material since January 2026, starting with refined rare earth oxide from [tag ReElement Technologies].
+> [tag SAGINT] addresses this by assigning each lot a Digital Warehouse Receipt, built from the producer's process data and re-checked at every transfer. Through ADI Foundation's partnership, these receipts are anchored on ADI Chain as a shared record that authorised lenders and insurers can consult independently.
 >
-> In the video, Svyatoslav Senyuta, Chief Business Officer at [tag ADI Foundation], walks through what happens before any receipt exists.
-
-Alt opening (precedent angle, replaces the first paragraph):
-> In 2014, a trader at China's Qingdao port used duplicated warehouse receipts to pledge the same metal to multiple banks, and lenders tightened commodity credit in response. Material only becomes collateral when its paperwork can be trusted.
+> The implication extends beyond a single transaction. Verified material can serve as collateral, giving producers a clearer path to financing and institutions a consistent standard for assessing physical assets onchain. SAGINT has issued receipts for production material since January 2026, beginning with refined rare earth oxide from [tag ReElement Technologies].
+>
+> Watch Svyatoslav Senyuta, Chief Business Officer at [tag ADI Foundation], explain the process behind each receipt.
 
 ## Instagram
 
@@ -45,13 +44,14 @@ Alt opening (precedent angle, replaces the first paragraph):
 >
 > That's the idea behind SAGINT's Digital Warehouse Receipts on ADI Chain. Each lot of critical minerals carries a record that lenders and insurers can check for themselves, so producers can use their stock to raise financing.
 >
-> Watch Svyatoslav Senyuta explain what happens before a receipt is issued →
+> Watch Svyatoslav Senyuta, CBO of ADI Foundation, explain what happens before a receipt is issued →
 >
 > #ADIChain #ADIFoundation #OnchainEconomy
 
 ## Levers used (styles/sales-psychology.md)
 
 - Loss frame: the lender's blind spot (A, LinkedIn) and a real precedent (B).
+- v3 (Polar): A closes on a named CTA with Svyatoslav's title. LinkedIn drops the global trade finance angle and follows the ADI structure: problem, mechanism, ADI's place, implication, proof.
 - Specificity: $2.5T gap, Qingdao 2014, January 2026, refined rare earth oxide.
 - Peer proof: ReElement Technologies as the first producer.
 - Outcome frame: stock becomes collateral. The video owns the mechanism.
@@ -64,6 +64,6 @@ Alt opening (precedent angle, replaces the first paragraph):
 
 ## Before posting
 
-- [ ] Confirm Svyatoslav Senyuta's title (public profiles list him at Visa).
+- [x] Svyatoslav Senyuta's title: CBO, ADI Foundation (confirmed by Polar).
 - [ ] Version B and the LinkedIn alt name a real fraud case and China. Check with the ADI team before using them.
 - [ ] Don't mention SAGINT's Sui partnership (house rule: keep the focus on ADI).
