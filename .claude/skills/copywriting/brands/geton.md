@@ -52,3 +52,4 @@ Brand kit defaults: one tilted lime label per layout, white outline on the **GET
 ## Launch status log
 - 18 Dec 2026: App Store approval pending, public app announcement on hold. 250 access codes already sent, to the First Class Boarding Pass holders (confirmed). Plan: priority access via TestFlight for those 250, framed as early boarding before the public App Store launch, with a 3-step email. Draft: `drafts/2026-12-18-geton-testflight.md`.
 - Public posts don't mention TestFlight (Polar, 18 Dec). Keep the how-to in the email; the post just says access is in their inbox.
+- Access announcements (Polar, 18 Dec): premium = calm and short. Frame as early access, priority only. "Invite" over "code" or "access". Drop hype words like "even".

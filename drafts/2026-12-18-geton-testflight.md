@@ -26,6 +26,17 @@ Levers: real scarcity (250 is a real limit), reason why (priority before the App
 >
 > If you hold one of those codes, you can download the app through TestFlight before it reaches the App Store. Check your inbox for 3 simple steps.
 
+## Final, premium (v7): early access, priority only
+
+**T. Recommended**
+> Early access to GetOn is now open, First Class only. Your invite is in your inbox.
+
+**U. Priority**
+> Priority access to GetOn is open to First Class only. Your invite is in your inbox.
+
+**V. Live**
+> GetOn early access is live for First Class. Your priority invite is in your inbox.
+
 ## Final, more assertive (v6)
 
 **Q. Recommended**
