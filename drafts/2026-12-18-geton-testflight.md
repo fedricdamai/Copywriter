@@ -26,6 +26,17 @@ Levers: real scarcity (250 is a real limit), reason why (priority before the App
 >
 > If you hold one of those codes, you can download the app through TestFlight before it reaches the App Store. Check your inbox for 3 simple steps.
 
+## One-liners
+
+**D. Before the App Store (recommended)**
+> The first 250 are on GetOn before it hits the App Store, so check your inbox for your TestFlight access.
+
+**E. Now boarding (only if the 250 are First Class)**
+> Now boarding First Class: priority access to GetOn is open on TestFlight for our top 250, and your code is in your inbox.
+
+**F. Plain announcement**
+> GetOn is live on TestFlight for the first 250, ahead of the App Store, so check your inbox for your code.
+
 ## Before posting
 
 - [ ] Are the 250 codes the First Class Boarding Pass holders? Version A says so. If not, use B or C.
