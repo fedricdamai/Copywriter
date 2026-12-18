@@ -59,6 +59,17 @@ Levers: real scarcity (250 is a real limit), reason why (priority before the App
 **L. Speaking to the 250**
 > First 250: your early access to GetOn is in your inbox. Download it now.
 
+## One-liners that say who the 250 are (v4)
+
+**M. Code holders (recommended, true either way)**
+> Got one of our 250 early access codes? You can download GetOn now, before the App Store. Check your inbox.
+
+**N. Waitlist (if the 250 are the top of the waitlist)**
+> The top 250 on our waitlist can download GetOn now, before the App Store. Your access is in your inbox.
+
+**O. Boarding Pass (if the 250 are First Class)**
+> First Class Boarding Pass holders, GetOn is ready for you before the App Store. Your access is in your inbox.
+
 ## Before posting
 
 - [ ] Are the 250 codes the First Class Boarding Pass holders? Version A says so. If not, use B or C.
