@@ -60,3 +60,4 @@ Brand kit defaults: one tilted lime label per layout, white outline on the **GET
 - Rejected (18 Dec): a USP paragraph listing card reach, cashback and transfer countries ("In practice, income received in US dollars can stay in dollars..."). State the USP as one benefit that answers the pain, not a feature list.
 - CTA (18 Dec): merge the carousel pointer and the waitlist into one line with a reason ("to bring your money into one place"). A bare "the carousel below shows..." isn't a CTA.
 - Pain descriptions that land (18 Dec): walk through the actual money path (dollar account in, euro account out, a separate provider in between) and end on the consequence (no single place that shows what you have).
+- "Unclear" (18 Dec): avoid finance jargon in GetOn copy ("admin", "invoice is settled", "provider"). Say who it's for, what happens to their money, and why that's a problem, in words a non-finance reader uses.

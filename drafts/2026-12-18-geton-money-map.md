@@ -139,3 +139,20 @@ Alt hooks:
 > For professionals with international clients, the hard part of getting paid starts after the money arrives.
 
 > Being paid in one currency and living in another usually means running your money across several apps.
+
+## Version 10 (clearer: plain words for the hook and the pain)
+
+> If your clients pay you in dollars but you live in euros, your money is probably split across several apps.
+>
+> One app receives your income. Another holds what you spend every day. Moving funds between them means converting currency and paying a fee, then waiting for it to arrive.
+>
+> With balances spread across apps and currencies, it's hard to see how much you actually have.
+>
+> GetOn is a money app built to bring all of that into one account.
+>
+> You can receive income, hold balances in the currencies you use, send money across borders and pay by card from the same app. Every balance sits in one view, alongside your transfers and card payments, so checking what you have in each currency takes one app.
+>
+> Swipe through to see how it works in practice 👇
+
+Alt hook:
+> Getting paid in one currency and spending in another usually means managing your money across several apps.
