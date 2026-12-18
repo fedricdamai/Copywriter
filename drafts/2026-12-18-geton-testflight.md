@@ -1,0 +1,34 @@
+# GetOn X post: TestFlight priority access for the first 250, 18 Dec 2026
+
+Rules: `brands/house-rules.md` + `brands/geton.md`.
+Context: App Store approval is pending, so the app announcement is on hold. Backup plan (Aditya, Varun): roll out via TestFlight for the 250 people who already hold codes, framed as priority boarding before the public App Store launch, with an email containing 3 simple steps.
+Levers: real scarcity (250 is a real limit), reason why (priority before the App Store), peer exclusivity. No dates promised.
+
+## A. Now boarding (recommended)
+
+> Now boarding: First Class.
+>
+> The first 250 have priority access to GetOn through TestFlight, before the public App Store launch.
+>
+> Check your inbox for your code and 3 simple steps to download.
+
+## B. The first 250 are in (adds the waitlist CTA)
+
+> The first 250 are in.
+>
+> Priority access to GetOn is now open on TestFlight, ahead of the public App Store launch. Your code and 3 simple steps to download are in your inbox.
+>
+> Not on the list yet? waitlist.geton.xyz
+
+## C. Direct
+
+> Early access to GetOn starts with 250 people.
+>
+> If you hold one of those codes, you can download the app through TestFlight before it reaches the App Store. Check your inbox for 3 simple steps.
+
+## Before posting
+
+- [ ] Are the 250 codes the First Class Boarding Pass holders? Version A says so. If not, use B or C.
+- [ ] TestFlight is iPhone only. If any of the 250 are on Android, say what they get (or add "on iPhone").
+- [ ] Post only once the TestFlight build and the email are live (target: tomorrow).
+- [ ] Confirm the waitlist is still open before using B's CTA.
