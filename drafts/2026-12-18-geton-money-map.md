@@ -22,11 +22,14 @@ Main:
 >
 > GetOn is a money app built to bring that into one account. You can receive income, hold balances in the currencies you use, send money across borders and pay by card from the same app.
 >
-> In practice, income received in US dollars can stay in dollars until you need it, then be spent in euros without routing it through another provider. The GetOn card is accepted in more than 170 countries and earns between 0.5% and 1.5% cashback, and transfers can be sent to 190 countries.
+> Every balance sits in one view, alongside your transfers and card payments, so checking what you have in each currency takes one app.
 >
 > The carousel below shows what that looks like for one professional working across three countries.
 >
 > Join the waitlist: waitlist.geton.xyz
+
+Alt USP line (uses the approved "All your money. One unified account." language):
+> All your money sits in one unified account, so you always know what you have in every currency, wherever you spend it.
 
 Sources: MX consumer research, 3.6 accounts on average across multiple institutions (survey of 1,000+ US adults): https://mx.com/research/financial-apps-fall-short/ . Cashback, 170+ and 190 countries: GetOn brand facts in `brands/geton.md`.
 
